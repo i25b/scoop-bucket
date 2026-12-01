@@ -1,0 +1,20 @@
+{
+    "##": "Source manifest https://github.com/chrishenn/scoops/blob/main/bucket/obslite.json",
+    "version": "0.9.3",
+    "description": "OBS Lite",
+    "homepage": "https://github.com/25Dark25/ObsLite",
+    "license": "MIT",
+    "url": "https://github.com/25Dark25/ObsLite/releases/download/v0.9.3/obs-lite-0.9.3-portable-windows-x64.zip",
+    "hash": "9a5e356c7297fbc9abae18f2ccf302201ff729949e562cd8081321685726980f",
+    "shortcuts": [
+        [
+            "obs-lite.exe",
+            "OBS Lite"
+        ]
+    ],
+    "pre_uninstall": "while (get-process -name obs-lite -ea 0) {stop-process -name obs-lite -force -ea 0; wait-process -name obs-lite -ea 0; start-sleep 0.5}",
+    "checkver": "github",
+    "autoupdate": {
+        "url": "https://github.com/25Dark25/ObsLite/releases/download/v$version/obs-lite-$version-portable-windows-x64.zip"
+    }
+}
