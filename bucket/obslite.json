@@ -12,15 +12,7 @@
             "OBS Lite"
         ]
     ],
-    "pre_install": [
-        "if (-not (Test-Path \"$persist_dir\\settings.json\")) {",
-        "    New-Item -Path \"$dir\\settings.json\" -ItemType File -Force | Out-Null",
-        "}"
-    ],
     "pre_uninstall": "while (get-process -name obs-lite -ea 0) {stop-process -name obs-lite -force -ea 0; wait-process -name obs-lite -ea 0; start-sleep 0.5}",
-    "persist": [
-        "settings.json"
-    ],
     "checkver": "github",
     "autoupdate": {
         "url": "https://github.com/25Dark25/ObsLite/releases/download/v$version/obs-lite-$version-portable-windows-x64.zip"
