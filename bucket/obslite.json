@@ -1,13 +1,13 @@
 {
     "##": "Source manifest https://github.com/chrishenn/scoops/blob/main/bucket/obslite.json",
-    "version": "0.9.9",
+    "version": "0.9.10",
     "description": "OBS Lite",
     "homepage": "https://github.com/25Dark25/ObsLite",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/25Dark25/ObsLite/releases/download/v0.9.9/obs-lite-0.9.9-portable-windows-x64.zip",
-            "hash": "7ab38c4da9ba5742114f3c0dd02f8780e23ee2cbaf456025bd2e76e0b3b9a33f"
+            "url": "https://github.com/25Dark25/ObsLite/releases/download/v0.9.10/obs-lite-0.9.10-portable-windows-x64.zip",
+            "hash": "6fcb73cc621025285e819fc6e94963ab2a0460a49d72c52584289ed812b0a3e9"
         }
     },
     "shortcuts": [
